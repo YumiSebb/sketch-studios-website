@@ -9,5 +9,8 @@ node_modules/
 .ssr-bundle.mjs
 *.log
 
+# macOS junk
+.DS_Store
+
 # Original source images for gallery (optimized versions live in gallery/teacher/)
 Completed Pictures/

@@ -4,6 +4,10 @@
 !.dev.vars.example
 .env*
 !.env.example
+
 node_modules/
 .ssr-bundle.mjs
 *.log
+
+# Original source images for gallery (optimized versions live in gallery/teacher/)
+Completed Pictures/

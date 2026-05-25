@@ -145,10 +145,10 @@ function HomePage() {
           <p className="body-text anim" style={{marginBottom:24,maxWidth:380}}>Real progress from students across all tracks.</p>
           <div className="store-grid anim">
             {[
-              { title: 'Portrait Study', meta: 'Core Technique', img: 'https://picsum.photos/seed/studentportrait/400/400' },
-              { title: 'Charcoal Still Life', meta: 'Core Technique', img: 'https://picsum.photos/seed/studentcharcoal/400/400' },
-              { title: 'Watercolor Landscape', meta: 'Advanced Mastery', img: 'https://picsum.photos/seed/studentwatercolor/400/400' },
-              { title: 'Abstract Expression', meta: 'Intuitive Flow', img: 'https://picsum.photos/seed/studentabstract/400/400' },
+              { title: 'Portrait Study', meta: 'Core Technique', img: '/gallery/students/student-07.png' },
+              { title: 'Still Life Study', meta: 'Core Technique', img: '/gallery/students/student-13.png' },
+              { title: 'Watercolor Landscape', meta: 'Advanced Mastery', img: '/gallery/students/student-08.png' },
+              { title: 'Abstract Expression', meta: 'Intuitive Flow', img: '/gallery/students/student-06.png' },
             ].map((item, i) => (
               <a key={i} className="store-card" href="/gallery/">
                 <div className="store-img"><img src={item.img} alt={item.title} loading="lazy" /></div>

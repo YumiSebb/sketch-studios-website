@@ -31,9 +31,9 @@ function BeforeAfterSlider() {
   return (
     <section className="ba-section anim">
       <div className="ba-slider" ref={sliderRef}>
-        <img src="/gallery/slider-after.png" alt="Student work after 8 weeks" />
+        <img src="/gallery/slider-after.png" alt="Brooklyn art student's drawing after 8 weeks of lessons at .Milky Studio Co" />
         <div className="ba-before" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
-          <img src="/gallery/slider-before.png" alt="Student work at week 1" />
+          <img src="/gallery/slider-before.png" alt="Brooklyn art student's first drawing at week 1 of art lessons" />
         </div>
         <span className="ba-label left">Week 1</span>
         <span className="ba-label right">Week 8</span>
@@ -151,7 +151,7 @@ function HomePage() {
               { title: 'Abstract Expression', meta: 'Intuitive Flow', img: '/gallery/students/student-06.png' },
             ].map((item, i) => (
               <a key={i} className="store-card" href="/gallery/">
-                <div className="store-img"><img src={item.img} alt={item.title} loading="lazy" /></div>
+                <div className="store-img"><img src={item.img} alt={`${item.title} — ${item.meta} student artwork from .Milky Studio Co Brooklyn art lessons`} loading="lazy" /></div>
                 <div className="store-meta">
                   <div className="store-item-title">{item.title}</div>
                   <div className="store-price">{item.meta}</div>

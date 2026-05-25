@@ -6,14 +6,47 @@ Disallow: /api/
 Sitemap: https://milkyartstudio.com/sitemap.xml
 `;
 
+const LASTMOD = '2026-05-25';
+
+const STUDENT_IMAGES = [
+  'student-01.jpg','student-02.jpg','student-03.png','student-04.png','student-05.png',
+  'student-06.png','student-07.png','student-08.png','student-09.png','student-10.png',
+  'student-11.png','student-12.png','student-13.png','student-14.png','student-15.png',
+  'student-17.png','student-18.png',
+];
+
+const TEACHER_IMAGES = [
+  { file: 'bonfire-dance.jpg',       caption: 'Soul on Fire — original oil painting by Brooklyn art teacher Milky' },
+  { file: 'the-violinist.jpg',       caption: 'Free Spirit — original oil painting by Brooklyn art teacher Milky' },
+  { file: 'rainbow-purim.jpg',       caption: 'Identity — original oil painting by Brooklyn art teacher Milky' },
+  { file: 'red-haired-portrait.jpg', caption: 'Red Boy — oil portrait by Brooklyn art teacher Milky' },
+  { file: 'sepia-self-portrait.jpg', caption: 'Old Soul — sepia oil portrait by Brooklyn art teacher Milky' },
+  { file: 'winter-figures.jpg',      caption: 'Brave — oil painting by Brooklyn art teacher Milky' },
+  { file: 'birds-of-mind.jpg',       caption: 'Being — oil painting by Brooklyn art teacher Milky' },
+  { file: 'purim-girl.jpg',          caption: 'Na Nach Child — oil painting by Brooklyn art teacher Milky' },
+  { file: 'yellow-boat.jpg',         caption: 'Still Water — acrylic painting by Brooklyn art teacher Milky' },
+];
+
+const galleryImages = [
+  ...STUDENT_IMAGES.map(f => `    <image:image><image:loc>https://milkyartstudio.com/gallery/students/${f}</image:loc><image:caption>Student artwork from .Milky Studio Co art lessons in Brooklyn, NY</image:caption></image:image>`),
+  ...TEACHER_IMAGES.map(t => `    <image:image><image:loc>https://milkyartstudio.com/gallery/teacher/${t.file}</image:loc><image:caption>${t.caption}</image:caption></image:image>`),
+].join('\n');
+
 const SITEMAP_XML = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://milkyartstudio.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://milkyartstudio.com/tracks</loc><priority>0.9</priority></url>
-  <url><loc>https://milkyartstudio.com/booking</loc><priority>0.9</priority></url>
-  <url><loc>https://milkyartstudio.com/store</loc><priority>0.9</priority></url>
-  <url><loc>https://milkyartstudio.com/about</loc><priority>0.8</priority></url>
-  <url><loc>https://milkyartstudio.com/gallery</loc><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://milkyartstudio.com/</loc><lastmod>${LASTMOD}</lastmod><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://milkyartstudio.com/tracks</loc><lastmod>${LASTMOD}</lastmod><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://milkyartstudio.com/booking</loc><lastmod>${LASTMOD}</lastmod><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://milkyartstudio.com/store</loc><lastmod>${LASTMOD}</lastmod><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://milkyartstudio.com/about</loc><lastmod>${LASTMOD}</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url>
+    <loc>https://milkyartstudio.com/gallery</loc>
+    <lastmod>${LASTMOD}</lastmod>
+    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+${galleryImages}
+  </url>
 </urlset>
 `;
 

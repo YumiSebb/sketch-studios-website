@@ -499,7 +499,7 @@ img { display: block; max-width: 100%; }
   position: relative;
   width: 100%;
   overflow: hidden;
-  aspect-ratio: 16/10;
+  aspect-ratio: 5/4;
   background: var(--cream-warm);
   user-select: none;
   touch-action: none;

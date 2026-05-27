@@ -49,7 +49,7 @@ function BeforeAfterSlider() {
           </div>
         </div>
       </div>
-      <div className="ba-caption">Student progress · 8 weeks</div>
+      <div className="ba-caption">What 8 weeks can do</div>
     </section>
   );
 }
@@ -105,8 +105,7 @@ function HomePage() {
       {/* Before/After + Quote */}
       <BeforeAfterSlider />
       <div className="ba-quote anim">
-        <div className="ba-quote-text">"I couldn't draw a straight line 8 weeks ago."</div>
-        <div className="ba-quote-attr">Core Technique student</div>
+        <div className="ba-quote-text">From your first line to a finished portrait.</div>
       </div>
 
       {/* Trust Bar */}

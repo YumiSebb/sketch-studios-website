@@ -516,6 +516,8 @@ img { display: block; max-width: 100%; }
 }
 
 .ba-before {
+  position: absolute;
+  inset: 0;
   clip-path: inset(0 50% 0 0);
 }
 

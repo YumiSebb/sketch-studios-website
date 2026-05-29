@@ -14,7 +14,7 @@ const TRACKS = [
     materials: 'Pencil, charcoal, paint',
     homework: 'Yes',
     tone: 'dark',
-    img: 'https://picsum.photos/seed/track-core-prod/800/500',
+    img: '/gallery/tracks/core.jpg',
   },
   {
     id: 'flow',
@@ -29,7 +29,7 @@ const TRACKS = [
     materials: 'Mixed media, collage',
     homework: 'Optional',
     tone: 'light',
-    img: 'https://picsum.photos/seed/track-flow-prod/800/500',
+    img: '/gallery/tracks/flow.jpg',
   },
   {
     id: 'master',
@@ -44,7 +44,7 @@ const TRACKS = [
     materials: 'Oil, watercolor, charcoal',
     homework: 'Yes',
     tone: 'red',
-    img: 'https://picsum.photos/seed/track-master-prod/800/500',
+    img: '/gallery/tracks/mastery.jpg',
   },
 ];
 

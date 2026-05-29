@@ -5,7 +5,7 @@ const TRACKS = [
     id: 'core',
     n: '01',
     title: 'Core Technique',
-    pitch: 'Actually learn to draw and paint — not just dabble. Structured lessons that build real skills.',
+    pitch: 'Actually learn to draw and paint, not just dabble. Structured lessons that build real skills.',
     bestFor: 'Skill builders',
     img: '/gallery/tracks/core.jpg',
   },
@@ -13,7 +13,7 @@ const TRACKS = [
     id: 'flow',
     n: '02',
     title: 'Intuitive Flow',
-    pitch: "Art as a mindful, pressure-free creative outlet. No grades, no pressure — just paint.",
+    pitch: "Art as a mindful, pressure-free creative outlet. No grades, no pressure. Just paint.",
     bestFor: 'Creative expression',
     img: '/gallery/tracks/flow.jpg',
   },
@@ -35,7 +35,7 @@ function TracksPage() {
       <section className="tracks-clean-hero">
         <div className="label anim" style={{justifyContent:'center'}}>Three tracks</div>
         <h1 className="tracks-clean-h1 anim">Choose your <span className="script">path.</span></h1>
-        <p className="tracks-clean-sub anim">Three ways to learn with Milky. Pick the one that fits — or let her help you decide.</p>
+        <p className="tracks-clean-sub anim">Three ways to learn with Milky. Pick the one that fits, or let her help you decide.</p>
       </section>
 
       <div className="tracks-clean-cards">

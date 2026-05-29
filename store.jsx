@@ -9,8 +9,7 @@ function StorePage() {
     dots: { position:'absolute', inset:0, backgroundImage:'radial-gradient(rgba(139,31,31,0.12) 1.5px, transparent 1.5px)', backgroundSize:'18px 18px' },
     ribbon: { position:'absolute', top:26, right:-46, transform:'rotate(45deg)', background:'var(--red)', color:'white', padding:'8px 56px', fontSize:11, fontWeight:700, letterSpacing:'0.18em', textTransform:'uppercase', boxShadow:'0 4px 12px rgba(61,18,6,0.2)' },
     tileScript: { fontFamily:'var(--script)', fontSize:54, color:'var(--deep)', fontWeight:700, position:'relative', lineHeight:0.9 },
-    h1: { fontFamily:'var(--serif)', fontSize:34, lineHeight:1.05, color:'var(--text)', marginBottom:14 },
-    desc: { fontSize:14.5, lineHeight:1.7, color:'var(--text-mid)', maxWidth:320, marginBottom:32 },
+    h1: { fontFamily:'var(--serif)', fontSize:34, lineHeight:1.1, color:'var(--text)', maxWidth:340, marginBottom:32 },
     cta: { display:'flex', alignItems:'center', justifyContent:'center', gap:10, background:'var(--red)', color:'white', padding:'17px', borderRadius:10, fontWeight:700, fontSize:12, letterSpacing:'0.08em', textTransform:'uppercase', textDecoration:'none', width:'100%', maxWidth:330, marginBottom:18 },
     note: { fontSize:13, lineHeight:1.6, color:'var(--text-mid)', maxWidth:320 },
     noteB: { color:'var(--text)', fontWeight:600 },
@@ -24,10 +23,9 @@ function StorePage() {
           <div style={s.ribbon}>Coming Soon</div>
           <div style={s.tileScript}>Milky's<br/>Shop</div>
         </div>
-        <h1 style={s.h1}>Something lovely is<br/>being painted.</h1>
-        <p style={s.desc}>The store gallery is coming soon. Originals, prints, and gifts — all made by hand.</p>
+        <h1 style={s.h1}>Original paintings, prints, and gifts coming soon.</h1>
         <a href={WA} style={s.cta}><WhatsAppIcon size={18} color="white"/>Reach out for a commission</a>
-        <p style={s.note}>Have a piece in mind already? <span style={s.noteB}>Text or call Milky</span> at <a href="tel:9298849382" style={s.phone}>929.884.9382</a> — she takes every commission request personally.</p>
+        <p style={s.note}>Have a piece in mind already? <span style={s.noteB}>Text or call Milky</span> at <a href="tel:9298849382" style={s.phone}>929.884.9382</a>. She takes every commission request personally.</p>
       </section>
       <SiteFooter />
     </div>

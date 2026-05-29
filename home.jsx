@@ -150,7 +150,7 @@ function HomePage() {
               { title: 'Abstract Expression', meta: 'Intuitive Flow', img: '/gallery/students/student-06.png' },
             ].map((item, i) => (
               <a key={i} className="store-card" href="/gallery/">
-                <div className="store-img"><img src={item.img} alt={`${item.title} — ${item.meta} student artwork from .Milky Studio Co Brooklyn art lessons`} loading="lazy" /></div>
+                <div className="store-img"><img src={item.img} alt={`${item.title}, ${item.meta} student artwork from .Milky Studio Co Brooklyn art lessons`} loading="lazy" /></div>
                 <div className="store-meta">
                   <div className="store-item-title">{item.title}</div>
                   <div className="store-price">{item.meta}</div>

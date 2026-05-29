@@ -110,7 +110,7 @@ function GalleryPage() {
       <div className="ig-grid">
         {items.map((item, i) => (
           <div key={`${tab}-${i}`} className="ig-cell" onClick={() => setSelected(i)}>
-            <img src={item.src} alt={item.title || (item.artist === 'Milky' ? `Original painting by Milky, Brooklyn art teacher — ${item.meta || 'mixed media'}` : 'Student artwork from .Milky Studio Co Brooklyn art lessons')} loading="lazy" />
+            <img src={item.src} alt={item.title || (item.artist === 'Milky' ? `Original painting by Milky, Brooklyn art teacher, ${item.meta || 'mixed media'}` : 'Student artwork from .Milky Studio Co Brooklyn art lessons')} loading="lazy" />
           </div>
         ))}
       </div>
@@ -136,7 +136,7 @@ function GalleryPage() {
                   </div>
                 </div>
                 <div className="ig-post-img">
-                  <img src={item.src} alt={item.title || (item.artist === 'Milky' ? `Original painting by Milky, Brooklyn art teacher — ${item.meta || 'mixed media'}` : 'Student artwork from .Milky Studio Co Brooklyn art lessons')} loading="lazy" />
+                  <img src={item.src} alt={item.title || (item.artist === 'Milky' ? `Original painting by Milky, Brooklyn art teacher, ${item.meta || 'mixed media'}` : 'Student artwork from .Milky Studio Co Brooklyn art lessons')} loading="lazy" />
                 </div>
                 <div className="ig-post-info">
                   <div className="ig-detail-title">{item.title}</div>
@@ -169,7 +169,7 @@ function GalleryPage() {
               </button>
             </div>
             <div className="ig-detail-img">
-              <img src={items[selected].src} alt={items[selected].title || (items[selected].artist === 'Milky' ? `Original painting by Milky, Brooklyn art teacher — ${items[selected].meta || 'mixed media'}` : 'Student artwork from .Milky Studio Co Brooklyn art lessons')} />
+              <img src={items[selected].src} alt={items[selected].title || (items[selected].artist === 'Milky' ? `Original painting by Milky, Brooklyn art teacher, ${items[selected].meta || 'mixed media'}` : 'Student artwork from .Milky Studio Co Brooklyn art lessons')} />
               {selected > 0 && (
                 <button className="ig-nav ig-nav-prev" onClick={(e) => { e.stopPropagation(); setSelected(selected - 1); }}>
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><polyline points="15 18 9 12 15 6"></polyline></svg>

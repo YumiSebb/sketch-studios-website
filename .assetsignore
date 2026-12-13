@@ -1,0 +1,30 @@
+# Files Cloudflare must NOT publish on the website.
+# The whole repo folder is the assets directory (wrangler.jsonc "assets.directory": "./"),
+# so anything not listed here is publicly downloadable.
+
+# Git history, dependencies, tooling
+.git
+.github
+.wrangler
+node_modules
+src
+build.mjs
+package.json
+package-lock.json
+wrangler.jsonc
+.gitignore
+.dev.vars*
+.env*
+
+# Page source (browsers load the compiled /dist/*.js instead)
+*.jsx
+
+# Notes, logs, scripts, originals
+*.md
+*.txt
+*.command
+*.bak
+*.mjs
+Completed Pictures
+gallery-data.json
+.DS_Store

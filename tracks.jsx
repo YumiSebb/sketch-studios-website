@@ -7,7 +7,7 @@ const TRACKS = [
     title: 'Core Technique',
     pitch: 'Actually learn to draw and paint, not just dabble. Structured lessons that build real skills.',
     bestFor: 'Skill builders',
-    img: '/gallery/tracks/core.jpg',
+    img: '/gallery/tracks/core.webp',
   },
   {
     id: 'flow',
@@ -15,7 +15,7 @@ const TRACKS = [
     title: 'Intuitive Flow',
     pitch: "Art as a mindful, pressure-free creative outlet. No grades, no pressure. Just paint.",
     bestFor: 'Creative expression',
-    img: '/gallery/tracks/flow.jpg',
+    img: '/gallery/tracks/flow.webp',
   },
   {
     id: 'master',
@@ -23,7 +23,7 @@ const TRACKS = [
     title: 'Advanced Mastery',
     pitch: 'Oil, watercolor, and hyper-realistic portrait drawing for students ready to push further.',
     bestFor: 'Pushing further',
-    img: '/gallery/tracks/mastery.jpg',
+    img: '/gallery/tracks/mastery.webp',
   },
 ];
 

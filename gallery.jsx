@@ -16,34 +16,34 @@ function GalleryPage() {
 
   const galleryData = {
     students: [
-      { src: '/gallery/students/student-01.jpg', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-02.jpg', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-03.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-04.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-05.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-06.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-07.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-08.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-09.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-10.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-11.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-12.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-13.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-14.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-15.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-17.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
-      { src: '/gallery/students/student-18.png', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-01.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-02.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-03.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-04.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-05.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-06.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-07.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-08.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-09.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-10.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-11.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-12.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-13.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-14.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-15.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-17.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
+      { src: '/gallery/students/student-18.webp', title: '', meta: '', artist: 'Student Work', date: '', desc: '' },
     ],
     teacher: [
-      { src: '/gallery/teacher/bonfire-dance.jpg', title: 'Soul on Fire', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
-      { src: '/gallery/teacher/the-violinist.jpg', title: 'Free Spirit', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
-      { src: '/gallery/teacher/rainbow-purim.jpg', title: 'Identity', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
-      { src: '/gallery/teacher/red-haired-portrait.jpg', title: 'Red Boy', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
-      { src: '/gallery/teacher/sepia-self-portrait.jpg', title: 'Old Soul', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
-      { src: '/gallery/teacher/winter-figures.jpg', title: 'Brave', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
-      { src: '/gallery/teacher/birds-of-mind.jpg', title: 'Being', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
-      { src: '/gallery/teacher/purim-girl.jpg', title: 'Na Nach Child', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
-      { src: '/gallery/teacher/yellow-boat.jpg', title: 'Still Water', meta: 'Acrylic on canvas', artist: 'Milky', date: '', desc: '' },
+      { src: '/gallery/teacher/bonfire-dance.webp', title: 'Soul on Fire', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
+      { src: '/gallery/teacher/the-violinist.webp', title: 'Free Spirit', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
+      { src: '/gallery/teacher/rainbow-purim.webp', title: 'Identity', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
+      { src: '/gallery/teacher/red-haired-portrait.webp', title: 'Red Boy', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
+      { src: '/gallery/teacher/sepia-self-portrait.webp', title: 'Old Soul', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
+      { src: '/gallery/teacher/winter-figures.webp', title: 'Brave', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
+      { src: '/gallery/teacher/birds-of-mind.webp', title: 'Being', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
+      { src: '/gallery/teacher/purim-girl.webp', title: 'Na Nach Child', meta: 'Oil on canvas', artist: 'Milky', date: '', desc: '' },
+      { src: '/gallery/teacher/yellow-boat.webp', title: 'Still Water', meta: 'Acrylic on canvas', artist: 'Milky', date: '', desc: '' },
     ],
   };
   const items = galleryData[tab];
@@ -110,7 +110,7 @@ function GalleryPage() {
       <div className="ig-grid">
         {items.map((item, i) => (
           <div key={`${tab}-${i}`} className="ig-cell" onClick={() => setSelected(i)}>
-            <img src={item.src} alt={item.title || (item.artist === 'Milky' ? `Original painting by Milky, Brooklyn art teacher, ${item.meta || 'mixed media'}` : 'Student artwork from .Milky Studio Co Brooklyn art lessons')} loading="lazy" />
+            <img src={item.src.replace('.webp', '-thumb.webp')} alt={item.title || (item.artist === 'Milky' ? `Original painting by Milky, Brooklyn art teacher, ${item.meta || 'mixed media'}` : 'Student artwork from .Milky Studio Co Brooklyn art lessons')} loading="lazy" />
           </div>
         ))}
       </div>

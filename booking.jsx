@@ -24,9 +24,9 @@ function BookingPage() {
           <h1 className="bookingC-headline anim">I'm so glad<br/>you're <span className="script">here.</span></h1>
 
           <div className="bookingC-letter">
-            <p className="anim">If you've made it this far, you're probably nervous, curious, or both. That's normal. Most of my students arrive convinced they "can't draw a stick figure."</p>
-            <p className="anim">The truth is, talent is a myth. It's built from hours of practice. You need someone who meets you exactly where you are, and you need the patience to show up every week and put in the work.</p>
-            <p className="anim">Whether you want to level up your portrait skills, explore the quiet of mindful painting, or a place for your kid to really level up their drawings, send me a message. Let's talk.</p>
+            <p>If you've made it this far, you're probably nervous, curious, or both. That's normal. Most of my students arrive convinced they "can't draw a stick figure."</p>
+            <p>The truth is, talent is a myth. It's built from hours of practice. You need someone who meets you exactly where you are, and you need the patience to show up every week and put in the work.</p>
+            <p>Whether you want to level up your portrait skills, explore the quiet of mindful painting, or a place for your kid to really level up their drawings, send me a message. Let's talk.</p>
             <div className="bookingC-sig anim">
               <div className="bookingC-signature">Milky</div>
               <div className="bookingC-sig-meta">Founder · Milky Studio Co</div>

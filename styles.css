@@ -2467,13 +2467,13 @@ img { display: block; max-width: 100%; }
 .sketch-gallery-date { color: var(--text-light); }
 
 /* ── SCROLL ANIMATIONS ────────────────────── */
-.anim {
+.js-anim .anim {
   opacity: 0;
   transform: translateY(24px);
   transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
               transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.anim.visible {
+.js-anim .anim.visible {
   opacity: 1;
   transform: none;
 }

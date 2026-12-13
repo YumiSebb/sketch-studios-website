@@ -6,25 +6,25 @@ Disallow: /api/
 Sitemap: https://milkyartstudio.com/sitemap.xml
 `;
 
-const LASTMOD = '2026-05-25';
+const LASTMOD = '2026-12-13';
 
 const STUDENT_IMAGES = [
-  'student-01.jpg','student-02.jpg','student-03.png','student-04.png','student-05.png',
-  'student-06.png','student-07.png','student-08.png','student-09.png','student-10.png',
-  'student-11.png','student-12.png','student-13.png','student-14.png','student-15.png',
-  'student-17.png','student-18.png',
+  'student-01.webp','student-02.webp','student-03.webp','student-04.webp','student-05.webp',
+  'student-06.webp','student-07.webp','student-08.webp','student-09.webp','student-10.webp',
+  'student-11.webp','student-12.webp','student-13.webp','student-14.webp','student-15.webp',
+  'student-17.webp','student-18.webp',
 ];
 
 const TEACHER_IMAGES = [
-  { file: 'bonfire-dance.jpg',       caption: 'Soul on Fire — original oil painting by Brooklyn art teacher Milky' },
-  { file: 'the-violinist.jpg',       caption: 'Free Spirit — original oil painting by Brooklyn art teacher Milky' },
-  { file: 'rainbow-purim.jpg',       caption: 'Identity — original oil painting by Brooklyn art teacher Milky' },
-  { file: 'red-haired-portrait.jpg', caption: 'Red Boy — oil portrait by Brooklyn art teacher Milky' },
-  { file: 'sepia-self-portrait.jpg', caption: 'Old Soul — sepia oil portrait by Brooklyn art teacher Milky' },
-  { file: 'winter-figures.jpg',      caption: 'Brave — oil painting by Brooklyn art teacher Milky' },
-  { file: 'birds-of-mind.jpg',       caption: 'Being — oil painting by Brooklyn art teacher Milky' },
-  { file: 'purim-girl.jpg',          caption: 'Na Nach Child — oil painting by Brooklyn art teacher Milky' },
-  { file: 'yellow-boat.jpg',         caption: 'Still Water — acrylic painting by Brooklyn art teacher Milky' },
+  { file: 'bonfire-dance.webp',       caption: 'Soul on Fire — original oil painting by Brooklyn art teacher Milky' },
+  { file: 'the-violinist.webp',       caption: 'Free Spirit — original oil painting by Brooklyn art teacher Milky' },
+  { file: 'rainbow-purim.webp',       caption: 'Identity — original oil painting by Brooklyn art teacher Milky' },
+  { file: 'red-haired-portrait.webp', caption: 'Red Boy — oil portrait by Brooklyn art teacher Milky' },
+  { file: 'sepia-self-portrait.webp', caption: 'Old Soul — sepia oil portrait by Brooklyn art teacher Milky' },
+  { file: 'winter-figures.webp',      caption: 'Brave — oil painting by Brooklyn art teacher Milky' },
+  { file: 'birds-of-mind.webp',       caption: 'Being — oil painting by Brooklyn art teacher Milky' },
+  { file: 'purim-girl.webp',          caption: 'Na Nach Child — oil painting by Brooklyn art teacher Milky' },
+  { file: 'yellow-boat.webp',         caption: 'Still Water — acrylic painting by Brooklyn art teacher Milky' },
 ];
 
 const galleryImages = [

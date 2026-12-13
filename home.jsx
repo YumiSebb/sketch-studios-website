@@ -31,9 +31,9 @@ function BeforeAfterSlider() {
   return (
     <section className="ba-section anim">
       <div className="ba-slider" ref={sliderRef}>
-        <img src="/gallery/slider-after.png" alt="Brooklyn art student's drawing after 8 weeks of lessons at .Milky Studio Co" />
+        <img src="/gallery/slider-after.webp" alt="Brooklyn art student's drawing after 8 weeks of lessons at .Milky Studio Co" />
         <div className="ba-before" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
-          <img src="/gallery/slider-before.png" alt="Brooklyn art student's first drawing at week 1 of art lessons" />
+          <img src="/gallery/slider-before.webp" alt="Brooklyn art student's first drawing at week 1 of art lessons" />
         </div>
         <span className="ba-label left">Week 1</span>
         <span className="ba-label right">Week 8</span>
@@ -56,9 +56,9 @@ function BeforeAfterSlider() {
 
 function Testimonials() {
   const testimonials = [
-    { quote: "I always wanted to learn to draw but felt too old to start. Milky made me realize that's nonsense. I'm 47 and I just finished my first charcoal portrait.", name: "D.R.", role: "Core Technique student, age 47", img: "/gallery/test-david.png" },
-    { quote: "The Intuitive Flow track is my therapy. I've learned to express myself in an entirely new way and how to use all different kinds of materials without judging myself.", name: "A.T.", role: "Intuitive Flow student, age 20", img: "/gallery/test-ava.png" },
-    { quote: "My son went from scratchy doodles to feeling comfortable drawing objects from real life in a few short months. He looks forward to his lesson all week.", name: "S.M.", role: "Parent of Core Technique student", img: "/gallery/test-sarah.png" },
+    { quote: "I always wanted to learn to draw but felt too old to start. Milky made me realize that's nonsense. I'm 47 and I just finished my first charcoal portrait.", name: "D.R.", role: "Core Technique student, age 47"  },
+    { quote: "The Intuitive Flow track is my therapy. I've learned to express myself in an entirely new way and how to use all different kinds of materials without judging myself.", name: "A.T.", role: "Intuitive Flow student, age 20"  },
+    { quote: "My son went from scratchy doodles to feeling comfortable drawing objects from real life in a few short months. He looks forward to his lesson all week.", name: "S.M.", role: "Parent of Core Technique student"  },
   ];
   const [current, setCurrent] = React.useState(0);
 
@@ -94,9 +94,9 @@ function HomePage() {
       {/* Hero */}
       <section className="hero">
         <div className="hero-overline">Art lessons · Events · Commissions</div>
-        <h1 className="anim">Learn, <span className="script">Gather,</span> Create.</h1>
-        <p className="hero-desc anim">Build independence through customized skill-based art lessons. Find inspiration in collaborative events centered on expression. Transform your space with a custom commission tailored to your vision.</p>
-        <div className="hero-btns anim">
+        <h1>Learn, <span className="script">Gather,</span> Create.</h1>
+        <p className="hero-desc">Build independence through customized skill-based art lessons. Find inspiration in collaborative events centered on expression. Transform your space with a custom commission tailored to your vision.</p>
+        <div className="hero-btns">
           <a href="/booking/" className="btn btn-solid">Book a lesson or event</a>
           <a href="/store/" className="btn btn-ghost">Start a commission</a>
         </div>
@@ -144,13 +144,13 @@ function HomePage() {
           <p className="body-text anim" style={{marginBottom:24,maxWidth:380}}>Real progress from students across all tracks.</p>
           <div className="store-grid anim">
             {[
-              { title: 'Portrait Study', meta: 'Core Technique', img: '/gallery/students/student-07.png' },
-              { title: 'Still Life Study', meta: 'Core Technique', img: '/gallery/students/student-13.png' },
-              { title: 'Watercolor Landscape', meta: 'Advanced Mastery', img: '/gallery/students/student-08.png' },
-              { title: 'Abstract Expression', meta: 'Intuitive Flow', img: '/gallery/students/student-06.png' },
+              { title: 'Portrait Study', meta: 'Core Technique', img: '/gallery/students/student-07.webp' },
+              { title: 'Still Life Study', meta: 'Core Technique', img: '/gallery/students/student-13.webp' },
+              { title: 'Watercolor Landscape', meta: 'Advanced Mastery', img: '/gallery/students/student-08.webp' },
+              { title: 'Abstract Expression', meta: 'Intuitive Flow', img: '/gallery/students/student-06.webp' },
             ].map((item, i) => (
               <a key={i} className="store-card" href="/gallery/">
-                <div className="store-img"><img src={item.img} alt={`${item.title}, ${item.meta} student artwork from .Milky Studio Co Brooklyn art lessons`} loading="lazy" /></div>
+                <div className="store-img"><img src={item.img.replace('.webp', '-thumb.webp')} alt={`${item.title}, ${item.meta} student artwork from .Milky Studio Co Brooklyn art lessons`} loading="lazy" /></div>
                 <div className="store-meta">
                   <div className="store-item-title">{item.title}</div>
                   <div className="store-price">{item.meta}</div>
